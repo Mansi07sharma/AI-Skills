@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+pymongo==4.7.2
+python-dotenv==1.0.1
+langchain==0.3.1
+langchain-google-genai==1.0.6
+bson==0.5.10
